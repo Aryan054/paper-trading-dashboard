@@ -1,0 +1,28 @@
+# Django Framework
+Django==5.0.6
+
+# Django REST Framework
+djangorestframework==3.15.1
+
+# CORS headers (to allow React frontend to connect)
+django-cors-headers==4.3.1
+
+# HTTP requests (for fetching live stock prices)
+requests==2.31.0
+
+# Environment variable handling
+python-dotenv==1.0.1
+
+# Time handling and utilities
+pytz==2024.1
+
+# For data parsing / API responses
+simplejson==3.19.2
+
+# (Optional but useful) for database operations
+psycopg2-binary==2.9.9   # Only if using PostgreSQL
+# sqlite3 is built-in with Python, no need to install separately
+
+# (Optional) for testing API endpoints
+pytest==8.2.2
+pytest-django==4.8.0
